@@ -1,0 +1,26 @@
+num1 = float(input("Enter the frist number:"))
+num2 = float(input("Enter the Second number:"))
+
+print("Select Operator")
+print("+ Addition")
+print("- Subraction")
+print("* Multiplication")
+print("/ Division")
+
+Op = input("Select the operator (+, -, *, /)")
+if Op == "+":
+print("Result:" , num1+num2)
+
+elif Op == "-":
+print("Result:" , num1-num2)
+
+elif Op == "*":
+print("Result:" , num1*num2)
+
+elif Op == "/":
+    if num2==0:
+      print("Error! Not Divisible by Zero")
+      else:
+            print("Result:" , num1/num2)
+else:
+print("Invalid Operator)
